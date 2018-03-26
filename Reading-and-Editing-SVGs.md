@@ -1,5 +1,3 @@
-Reading and Editing SVGs
-
 **Prerequisite: [[Setup]]**
 
 ## Obtaining the Image
