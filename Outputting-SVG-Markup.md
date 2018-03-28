@@ -1,4 +1,4 @@
-**Prerequisites: [[Setup]], [[Creating SVGs]]**
+**Prerequisites: [[Creating SVGs]], [[Editing the Document]]**
 
 ## Sending as a Response
 
