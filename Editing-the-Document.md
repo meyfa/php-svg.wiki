@@ -78,4 +78,4 @@ Meanwhile, `fill`, `stroke` and `stroke-width` are not attributes. They have to 
 
 ## Next Steps
 
-See [[Outputting SVG Markup]].
+* [[Outputting SVG Markup]]
