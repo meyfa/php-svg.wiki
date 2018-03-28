@@ -33,4 +33,4 @@ See [[Creating SVGs]].
 
 ## Next Steps
 
-See [[Editing the Document]].
+* [[Editing the Document]]
