@@ -3,8 +3,6 @@
 * PHP version 5.3 or later
 * GD extension for PHP (available on most installations) if you want to use the rasterization feature
 
-
-
 ## Installation
 
 ### Composer
@@ -36,3 +34,8 @@ require __DIR__.'/<path_where_you_put_it>/autoloader.php';
 ```
 
 Due to the nature of autoloading, you can now use all of PHP-SVG's classes straight away, without having to require anything else.
+
+## Next Steps
+
+* [[Creating SVGs]]
+* [[Reading SVGs]]
