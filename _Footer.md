@@ -1,0 +1,1 @@
+PHP-SVG (including this documentation) © Fabian Meyer. Licensed under the [MIT License](https://github.com/meyfa/php-svg/blob/master/LICENSE).
