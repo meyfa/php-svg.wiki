@@ -1,4 +1,7 @@
 * [[Introduction|Home]]
 * [[Setup]]
-* [[Creating SVGs]]
-* [[Reading and Editing SVGs]]
+* Obtaining an Image
+    - [[Creating SVGs]]
+    - [[Reading SVGs]]
+* [[Editing the Document]]
+* [[Outputting SVG Markup]]
