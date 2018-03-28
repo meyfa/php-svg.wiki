@@ -1,4 +1,4 @@
-**Prerequisite: [[Setup|Setup]]**
+**Prerequisite: [[Setup]]**
 
 ## Basic Construction
 
@@ -39,6 +39,8 @@ $image = new SVGImage(100, 100, array(
 
 
 ## Editing the Document
+
+**Main article: [[Reading and Editing SVGs]]**
 
 To add different elements to the image, you need to access its document:
 
