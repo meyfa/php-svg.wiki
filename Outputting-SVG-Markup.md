@@ -8,9 +8,9 @@ All instances of `SVGImage` are directly convertible to `string`. This means you
 <?php
 require __DIR__ . '/vendor/autoload.php';
 
-use SVG\SVGImage;
+use SVG\SVG;
 
-$image = new SVGImage(100, 100);
+$image = new SVG(100, 100);
 
 header('Content-Type: image/svg+xml');
 echo $image;
