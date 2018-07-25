@@ -2,21 +2,21 @@
 
 ## Creating the Image
 
-To create an SVG, you need to instantiate `SVG\SVGImage`, like so:
+To create an SVG, you need to instantiate `SVG\SVG`, like so:
 
 ```php
 <?php
 require __DIR__ . '/vendor/autoload.php';
 
-use SVG\SVGImage;
+use SVG\SVG;
 
 // image with 100x100 viewport
-$image = new SVGImage(100, 100);
+$image = new SVG(100, 100);
 ```
 
 ### Attributes
 
-The `SVGImage` constructor accepts a few arguments:
+The `SVG` constructor accepts a few arguments:
 
 * the viewport width (`<svg width="..."`)
 * the viewport height (`<svg height="..."`)
@@ -28,10 +28,10 @@ Namespaces would be set like this:
 <?php
 require __DIR__ . '/vendor/autoload.php';
 
-use SVG\SVGImage;
+use SVG\SVG;
 
 // image with 100x100 viewport and custom namespaces
-$image = new SVGImage(100, 100, array(
+$image = new SVG(100, 100, array(
     'inkscape' => 'http://www.inkscape.org/namespaces/inkscape',
 ));
 ```
